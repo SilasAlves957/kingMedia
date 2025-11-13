@@ -53,7 +53,7 @@ const livrosData = [
   },
   {
     id: "9",
-    title: "O homem de giz",
+    title: "A rainha vermelha",
     genre: "Drama"
   },
 ];

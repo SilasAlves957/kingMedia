@@ -32,3 +32,5 @@ export default function CardSeries({ title, genre, image }: CardSeriesProps) {
     </TouchableOpacity>
   );
 }
+
+///boa noite///
